@@ -1,0 +1,21 @@
+<idea-plugin>
+    <id>com.todomd.plugin</id>
+    <name>TODO.md Manager</name>
+    <vendor>TodoMD</vendor>
+    <description>Manage a TODO.md file as a structured task tree with checkboxes</description>
+    <version>1.0.0</version>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.plugins.terminal</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+            id="TODO.md"
+            anchor="right"
+            factoryClass="com.todomd.plugin.TodoToolWindowFactory"
+            icon="AllIcons.General.TodoDefault" />
+
+        <projectService
+            serviceImplementation="com.todomd.plugin.TodoService" />
+    </extensions>
+</idea-plugin>
